@@ -59,6 +59,8 @@ It is **not** a companion in the AI sense and **not** a phone accessory. It runs
 | 🔦 Flashlight | White LED + BC847C driver | Utility light |
 | 🚦 Status LED | RGB LED | Notification / mode indicator |
 
+[Mk1b skin sensor schematic in ECAD Forge](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fporupski%2Fkompic-wearable%2Fblob%2Fmain%2Fhardware%2FKompic_Mk1b%2F6_PCB2_Skin_Sensors_LRA.kicad_sch&view=schematic)
+
 ---
 
 ## Repository layout
